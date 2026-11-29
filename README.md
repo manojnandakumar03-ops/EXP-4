@@ -80,26 +80,27 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 Build each rectifier in Proteus, with and without the capacitor filter. Use the virtual oscilloscope to display the input (secondary) and output waveforms together, and paste the screenshots below.
 
 ### Half wave rectifier without filter – waveform
+<img width="835" height="536" alt="image" src="https://github.com/user-attachments/assets/5cb895b0-9c1a-4170-8ecb-c805c7f9db11" />
 
-*[ Paste the Proteus half wave rectifier without filter waveform screenshot here ]*
 
 **Figure 5:** Proteus waveform – half wave rectifier without filter
 
 ### Half wave rectifier with filter – waveform
 
-*[ Paste the Proteus half wave rectifier with filter waveform screenshot here ]*
+<img width="832" height="472" alt="image" src="https://github.com/user-attachments/assets/8b398f86-c7c1-4c1c-9bd9-b3e50b805ac4" />
 
 **Figure 6:** Proteus waveform – half wave rectifier with filter
 
 ### Full wave bridge rectifier without filter – waveform
 
-*[ Paste the Proteus full wave bridge rectifier without filter waveform screenshot here ]*
+<img width="757" height="392" alt="image" src="https://github.com/user-attachments/assets/f701cb11-ef76-4293-b305-988c270cf0ed" />
+
 
 **Figure 7:** Proteus waveform – full wave bridge rectifier without filter
 
 ### Full wave bridge rectifier with filter – waveform
+<img width="757" height="397" alt="image" src="https://github.com/user-attachments/assets/9efa517e-09d3-42a4-933d-668fd6901ad3" />
 
-*[ Paste the Proteus full wave bridge rectifier with filter waveform screenshot here ]*
 
 **Figure 8:** Proteus waveform – full wave bridge rectifier with filter
 
